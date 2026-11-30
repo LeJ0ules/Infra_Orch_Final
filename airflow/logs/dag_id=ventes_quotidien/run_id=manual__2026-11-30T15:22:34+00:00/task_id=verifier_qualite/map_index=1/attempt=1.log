@@ -1,0 +1,19 @@
+[2026-11-30T15:22:36.631+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-11-30T15:22:36.648+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ventes_quotidien.verifier_qualite manual__2026-11-30T15:22:34+00:00 map_index=1 [queued]>
+[2026-11-30T15:22:36.654+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ventes_quotidien.verifier_qualite manual__2026-11-30T15:22:34+00:00 map_index=1 [queued]>
+[2026-11-30T15:22:36.657+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-11-30T15:22:36.670+0000] {taskinstance.py:2890} INFO - Executing <Mapped(_PythonDecoratedOperator): verifier_qualite> on 2026-11-30 15:22:34+00:00
+[2026-11-30T15:22:36.676+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'ventes_quotidien', 'verifier_qualite', 'manual__2026-11-30T15:22:34+00:00', '--job-id', '18', '--raw', '--subdir', 'DAGS_FOLDER/ventes_dag.py', '--cfg-path', '/tmp/tmp64ewwdki', '--map-index', '1']
+[2026-11-30T15:22:36.677+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=1277) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-11-30T15:22:36.677+0000] {standard_task_runner.py:105} INFO - Job 18: Subtask verifier_qualite
+[2026-11-30T15:22:36.678+0000] {standard_task_runner.py:72} INFO - Started process 1284 to run task
+[2026-11-30T15:22:36.780+0000] {task_command.py:467} INFO - Running <TaskInstance: ventes_quotidien.verifier_qualite manual__2026-11-30T15:22:34+00:00 map_index=1 [running]> on host 18cc72b0695e
+[2026-11-30T15:22:36.850+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='ventes_quotidien' AIRFLOW_CTX_TASK_ID='verifier_qualite' AIRFLOW_CTX_EXECUTION_DATE='2026-11-30T15:22:34+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-30T15:22:34+00:00'
+[2026-11-30T15:22:36.851+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-11-30T15:22:36.895+0000] {ventes_dag.py:107} INFO - Qualité {'fichier': 'ventes_M02_2026-11-30.csv', 'total': 10005, 'rejetees': 20, 'taux_rejet': 0.002, 'motifs': {'quantite_hors_plage': 7, 'manquant:quantite': 8, 'doublon': 5}}
+[2026-11-30T15:22:36.898+0000] {python.py:240} INFO - Done. Returned value was: {'fichier': 'ventes_M02_2026-11-30.csv', 'total': 10005, 'rejetees': 20, 'taux_rejet': 0.002, 'motifs': {'quantite_hors_plage': 7, 'manquant:quantite': 8, 'doublon': 5}}
+[2026-11-30T15:22:37.154+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-11-30T15:22:37.155+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=ventes_quotidien, task_id=verifier_qualite, run_id=manual__2026-11-30T15:22:34+00:00, map_index=1, execution_date=20261130T152234, start_date=20261130T152236, end_date=20261130T152237
+[2026-11-30T15:22:37.226+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-11-30T15:22:37.242+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-11-30T15:22:37.243+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

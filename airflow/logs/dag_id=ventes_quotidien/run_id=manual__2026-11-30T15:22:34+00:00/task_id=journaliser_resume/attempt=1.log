@@ -1,0 +1,19 @@
+[2026-11-30T15:22:40.858+0000] {local_task_job_runner.py:123} INFO - ::group::Pre task execution logs
+[2026-11-30T15:22:40.869+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: ventes_quotidien.journaliser_resume manual__2026-11-30T15:22:34+00:00 [queued]>
+[2026-11-30T15:22:40.874+0000] {taskinstance.py:2614} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: ventes_quotidien.journaliser_resume manual__2026-11-30T15:22:34+00:00 [queued]>
+[2026-11-30T15:22:40.874+0000] {taskinstance.py:2867} INFO - Starting attempt 1 of 3
+[2026-11-30T15:22:40.879+0000] {taskinstance.py:2890} INFO - Executing <Task(_PythonDecoratedOperator): journaliser_resume> on 2026-11-30 15:22:34+00:00
+[2026-11-30T15:22:40.884+0000] {logging_mixin.py:190} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:70 DeprecationWarning: This process (pid=1295) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-11-30T15:22:40.884+0000] {standard_task_runner.py:104} INFO - Running: ['airflow', 'tasks', 'run', 'ventes_quotidien', 'journaliser_resume', 'manual__2026-11-30T15:22:34+00:00', '--job-id', '22', '--raw', '--subdir', 'DAGS_FOLDER/ventes_dag.py', '--cfg-path', '/tmp/tmpccy6jggp']
+[2026-11-30T15:22:40.884+0000] {standard_task_runner.py:105} INFO - Job 22: Subtask journaliser_resume
+[2026-11-30T15:22:40.884+0000] {standard_task_runner.py:72} INFO - Started process 1296 to run task
+[2026-11-30T15:22:40.907+0000] {task_command.py:467} INFO - Running <TaskInstance: ventes_quotidien.journaliser_resume manual__2026-11-30T15:22:34+00:00 [running]> on host 18cc72b0695e
+[2026-11-30T15:22:40.944+0000] {taskinstance.py:3134} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='ventes_quotidien' AIRFLOW_CTX_TASK_ID='journaliser_resume' AIRFLOW_CTX_EXECUTION_DATE='2026-11-30T15:22:34+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-30T15:22:34+00:00'
+[2026-11-30T15:22:40.944+0000] {taskinstance.py:732} INFO - ::endgroup::
+[2026-11-30T15:22:40.945+0000] {ventes_dag.py:172} INFO - Run terminé pour 2026-11-30 : 49926 lignes chargées, 100 rejetées, 150 agrégats CA
+[2026-11-30T15:22:40.945+0000] {python.py:240} INFO - Done. Returned value was: None
+[2026-11-30T15:22:40.951+0000] {taskinstance.py:341} INFO - ::group::Post task execution logs
+[2026-11-30T15:22:40.951+0000] {taskinstance.py:353} INFO - Marking task as SUCCESS. dag_id=ventes_quotidien, task_id=journaliser_resume, run_id=manual__2026-11-30T15:22:34+00:00, execution_date=20261130T152234, start_date=20261130T152240, end_date=20261130T152240
+[2026-11-30T15:22:40.984+0000] {local_task_job_runner.py:266} INFO - Task exited with return code 0
+[2026-11-30T15:22:40.992+0000] {taskinstance.py:3901} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-11-30T15:22:40.992+0000] {local_task_job_runner.py:245} INFO - ::endgroup::

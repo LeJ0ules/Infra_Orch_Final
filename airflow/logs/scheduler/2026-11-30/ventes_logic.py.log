@@ -1,0 +1,260 @@
+[2026-11-30T14:45:03.497+0000] {processor.py:186} INFO - Started process (PID=486) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:45:03.499+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T14:45:03.507+0000] {logging_mixin.py:190} INFO - [2026-11-30T14:45:03.506+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:45:03.551+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:45:03.588+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.107 seconds
+[2026-11-30T14:45:33.991+0000] {processor.py:186} INFO - Started process (PID=496) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:45:33.992+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T14:45:33.995+0000] {logging_mixin.py:190} INFO - [2026-11-30T14:45:33.994+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:45:33.999+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:45:34.016+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.032 seconds
+[2026-11-30T14:46:04.323+0000] {processor.py:186} INFO - Started process (PID=514) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:46:04.325+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T14:46:04.330+0000] {logging_mixin.py:190} INFO - [2026-11-30T14:46:04.330+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:46:04.335+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:46:04.363+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.048 seconds
+[2026-11-30T14:46:34.802+0000] {processor.py:186} INFO - Started process (PID=532) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:46:34.804+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T14:46:34.807+0000] {logging_mixin.py:190} INFO - [2026-11-30T14:46:34.807+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:46:34.813+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:46:34.834+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.040 seconds
+[2026-11-30T14:47:05.280+0000] {processor.py:186} INFO - Started process (PID=550) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:47:05.282+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T14:47:05.285+0000] {logging_mixin.py:190} INFO - [2026-11-30T14:47:05.284+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:47:05.291+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:47:05.318+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.055 seconds
+[2026-11-30T14:52:25.014+0000] {processor.py:186} INFO - Started process (PID=568) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:52:25.017+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T14:52:25.022+0000] {logging_mixin.py:190} INFO - [2026-11-30T14:52:25.021+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:52:25.030+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T14:52:25.066+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.067 seconds
+[2026-11-30T15:04:33.794+0000] {processor.py:186} INFO - Started process (PID=586) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:04:33.795+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:04:33.797+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:04:33.797+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:04:33.804+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:04:33.827+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.040 seconds
+[2026-11-30T15:05:04.176+0000] {processor.py:186} INFO - Started process (PID=604) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:05:04.177+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:05:04.180+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:05:04.179+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:05:04.184+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:05:04.202+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.036 seconds
+[2026-11-30T15:05:34.566+0000] {processor.py:186} INFO - Started process (PID=622) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:05:34.569+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:05:34.582+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:05:34.581+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:05:34.590+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:05:34.615+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.067 seconds
+[2026-11-30T15:06:04.981+0000] {processor.py:186} INFO - Started process (PID=640) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:06:04.982+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:06:04.984+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:06:04.984+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:06:04.989+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:06:05.007+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.034 seconds
+[2026-11-30T15:06:35.404+0000] {processor.py:186} INFO - Started process (PID=658) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:06:35.406+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:06:35.409+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:06:35.409+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:06:35.414+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:06:35.441+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.047 seconds
+[2026-11-30T15:07:05.878+0000] {processor.py:186} INFO - Started process (PID=676) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:07:05.879+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:07:05.882+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:07:05.881+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:07:05.887+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:07:05.904+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.036 seconds
+[2026-11-30T15:07:36.292+0000] {processor.py:186} INFO - Started process (PID=694) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:07:36.294+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:07:36.298+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:07:36.297+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:07:36.307+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:07:36.328+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.045 seconds
+[2026-11-30T15:08:06.857+0000] {processor.py:186} INFO - Started process (PID=712) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:08:06.894+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:08:06.914+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:08:06.912+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:08:06.929+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:08:06.961+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.117 seconds
+[2026-11-30T15:08:37.327+0000] {processor.py:186} INFO - Started process (PID=730) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:08:37.329+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:08:37.333+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:08:37.333+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:08:37.339+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:08:37.363+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.042 seconds
+[2026-11-30T15:09:07.774+0000] {processor.py:186} INFO - Started process (PID=748) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:09:07.775+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:09:07.779+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:09:07.779+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:09:07.784+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:09:07.806+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.041 seconds
+[2026-11-30T15:09:38.168+0000] {processor.py:186} INFO - Started process (PID=766) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:09:38.169+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:09:38.173+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:09:38.173+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:09:38.179+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:09:38.199+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.039 seconds
+[2026-11-30T15:10:08.573+0000] {processor.py:186} INFO - Started process (PID=784) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:10:08.574+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:10:08.580+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:10:08.579+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:10:08.585+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:10:08.609+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.044 seconds
+[2026-11-30T15:10:38.974+0000] {processor.py:186} INFO - Started process (PID=802) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:10:38.975+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:10:38.977+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:10:38.976+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:10:38.983+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:10:38.998+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.031 seconds
+[2026-11-30T15:11:09.366+0000] {processor.py:186} INFO - Started process (PID=820) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:11:09.367+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:11:09.374+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:11:09.373+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:11:09.380+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:11:09.399+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.038 seconds
+[2026-11-30T15:11:39.720+0000] {processor.py:186} INFO - Started process (PID=837) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:11:39.721+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:11:39.722+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:11:39.722+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:11:39.726+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:11:39.743+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.027 seconds
+[2026-11-30T15:12:10.074+0000] {processor.py:186} INFO - Started process (PID=848) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:12:10.075+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:12:10.078+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:12:10.078+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:12:10.081+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:12:10.097+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.030 seconds
+[2026-11-30T15:12:40.427+0000] {processor.py:186} INFO - Started process (PID=866) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:12:40.428+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:12:40.429+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:12:40.429+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:12:40.434+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:12:40.449+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.028 seconds
+[2026-11-30T15:13:10.868+0000] {processor.py:186} INFO - Started process (PID=884) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:13:10.869+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:13:10.873+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:13:10.873+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:13:10.881+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:13:10.909+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.053 seconds
+[2026-11-30T15:13:41.253+0000] {processor.py:186} INFO - Started process (PID=902) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:13:41.253+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:13:41.255+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:13:41.255+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:13:41.262+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:13:41.276+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.029 seconds
+[2026-11-30T15:14:11.616+0000] {processor.py:186} INFO - Started process (PID=920) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:14:11.617+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:14:11.619+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:14:11.619+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:14:11.624+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:14:11.640+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.033 seconds
+[2026-11-30T15:14:42.048+0000] {processor.py:186} INFO - Started process (PID=938) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:14:42.048+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:14:42.051+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:14:42.051+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:14:42.057+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:14:42.072+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.032 seconds
+[2026-11-30T15:15:12.382+0000] {processor.py:186} INFO - Started process (PID=956) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:15:12.383+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:15:12.385+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:15:12.385+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:15:12.390+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:15:12.406+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.032 seconds
+[2026-11-30T15:15:42.940+0000] {processor.py:186} INFO - Started process (PID=974) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:15:42.942+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:15:42.944+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:15:42.943+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:15:42.948+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:15:42.969+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.035 seconds
+[2026-11-30T15:16:13.382+0000] {processor.py:186} INFO - Started process (PID=992) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:16:13.384+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:16:13.391+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:16:13.390+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:16:13.402+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:16:13.420+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.048 seconds
+[2026-11-30T15:16:43.756+0000] {processor.py:186} INFO - Started process (PID=1010) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:16:43.756+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:16:43.759+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:16:43.758+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:16:43.764+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:16:43.778+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.028 seconds
+[2026-11-30T15:17:14.182+0000] {processor.py:186} INFO - Started process (PID=1028) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:17:14.183+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:17:14.187+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:17:14.186+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:17:14.193+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:17:14.218+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.045 seconds
+[2026-11-30T15:17:44.575+0000] {processor.py:186} INFO - Started process (PID=1046) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:17:44.578+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:17:44.582+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:17:44.582+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:17:44.587+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:17:44.611+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.043 seconds
+[2026-11-30T15:18:14.964+0000] {processor.py:186} INFO - Started process (PID=1064) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:18:14.966+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:18:14.970+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:18:14.969+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:18:14.978+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:18:14.998+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.044 seconds
+[2026-11-30T15:18:45.496+0000] {processor.py:186} INFO - Started process (PID=1120) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:18:45.497+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:18:45.499+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:18:45.499+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:18:45.504+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:18:45.523+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.036 seconds
+[2026-11-30T15:19:15.905+0000] {processor.py:186} INFO - Started process (PID=1138) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:19:15.907+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:19:15.910+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:19:15.910+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:19:15.914+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:19:15.933+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.038 seconds
+[2026-11-30T15:19:46.502+0000] {processor.py:186} INFO - Started process (PID=1156) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:19:46.504+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:19:46.507+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:19:46.507+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:19:46.513+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:19:46.534+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.041 seconds
+[2026-11-30T15:20:16.980+0000] {processor.py:186} INFO - Started process (PID=1174) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:20:16.994+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:20:16.999+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:20:16.999+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:20:17.009+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:20:17.041+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.069 seconds
+[2026-11-30T15:20:47.420+0000] {processor.py:186} INFO - Started process (PID=1192) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:20:47.422+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:20:47.426+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:20:47.425+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:20:47.429+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:20:47.446+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.032 seconds
+[2026-11-30T15:21:17.868+0000] {processor.py:186} INFO - Started process (PID=1210) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:21:17.869+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:21:17.873+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:21:17.872+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:21:17.879+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:21:17.895+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.039 seconds
+[2026-11-30T15:21:48.303+0000] {processor.py:186} INFO - Started process (PID=1228) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:21:48.304+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:21:48.308+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:21:48.307+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:21:48.314+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:21:48.329+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.034 seconds
+[2026-11-30T15:22:18.822+0000] {processor.py:186} INFO - Started process (PID=1246) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:22:18.824+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:22:18.827+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:22:18.826+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:22:18.835+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:22:18.851+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.037 seconds
+[2026-11-30T15:22:49.635+0000] {processor.py:186} INFO - Started process (PID=1306) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:22:49.636+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:22:49.640+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:22:49.640+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:22:49.648+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:22:49.670+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.045 seconds
+[2026-11-30T15:23:20.057+0000] {processor.py:186} INFO - Started process (PID=1324) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:23:20.058+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:23:20.060+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:23:20.060+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:23:20.064+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:23:20.081+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.033 seconds
+[2026-11-30T15:23:50.498+0000] {processor.py:186} INFO - Started process (PID=1342) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:23:50.500+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:23:50.505+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:23:50.503+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:23:50.512+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:23:50.534+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.042 seconds
+[2026-11-30T15:24:20.883+0000] {processor.py:186} INFO - Started process (PID=1360) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:24:20.884+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:24:20.886+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:24:20.886+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:24:20.890+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:24:20.906+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.028 seconds
+[2026-11-30T15:24:51.340+0000] {processor.py:186} INFO - Started process (PID=1377) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:24:51.342+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:24:51.346+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:24:51.345+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:24:51.352+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:24:51.378+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.045 seconds
+[2026-11-30T15:25:21.883+0000] {processor.py:186} INFO - Started process (PID=1388) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:25:21.885+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:25:21.888+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:25:21.888+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:25:21.895+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:25:21.918+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.046 seconds
+[2026-11-30T15:25:52.319+0000] {processor.py:186} INFO - Started process (PID=1406) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:25:52.320+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:25:52.324+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:25:52.323+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:25:52.331+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:25:52.359+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.051 seconds
+[2026-11-30T15:26:22.772+0000] {processor.py:186} INFO - Started process (PID=1424) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:26:22.774+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:26:22.778+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:26:22.778+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:26:22.783+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:26:22.808+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.046 seconds
+[2026-11-30T15:26:53.183+0000] {processor.py:186} INFO - Started process (PID=1442) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:26:53.184+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:26:53.186+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:26:53.186+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:26:53.191+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:26:53.210+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.034 seconds
+[2026-11-30T15:27:23.566+0000] {processor.py:186} INFO - Started process (PID=1460) to work on /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:27:23.568+0000] {processor.py:914} INFO - Processing file /opt/airflow/dags/ventes_logic.py for tasks to queue
+[2026-11-30T15:27:23.573+0000] {logging_mixin.py:190} INFO - [2026-11-30T15:27:23.572+0000] {dagbag.py:588} INFO - Filling up the DagBag from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:27:23.578+0000] {processor.py:927} WARNING - No viable dags retrieved from /opt/airflow/dags/ventes_logic.py
+[2026-11-30T15:27:23.599+0000] {processor.py:208} INFO - Processing /opt/airflow/dags/ventes_logic.py took 0.045 seconds
